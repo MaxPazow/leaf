@@ -1,0 +1,8 @@
+node_modules/
+dist/
+work/
+.build/
+.DS_Store
+
+outputs/
+cache/
